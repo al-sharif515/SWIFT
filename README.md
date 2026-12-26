@@ -73,3 +73,11 @@ end
 ```bash
 swift
 ```
+
+---
+
+## 🤝 Contributors
+
+- **[@al-sharif515](https://github.com/al-sharif515)** — Creator & Maintainer
+- **Gemini** — AI Contributor (5-tone logo shading, hardware cleanup, Disk/Battery stats, Nerd Font icons, README)
+- **Claude** — AI Contributor (Initial Rust architecture & core fetch logic)
